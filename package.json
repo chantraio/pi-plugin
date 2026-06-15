@@ -1,0 +1,21 @@
+{
+  "name": "pi-chantra-plugin",
+  "version": "0.1.0",
+  "description": "Connect Pi agents through Chantra channels: create event feeds, publish workflow messages, and build distributed agent pipelines.",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "chantra", "extension"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/chantra.ts"]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
