@@ -1,4 +1,4 @@
-# pi-chantra-plugin
+# @chantraio/pi-plugin
 
 Chantra for Pi: an AI-native event layer that lets Pi agents create channels, publish events, and coordinate distributed workflows.
 
@@ -69,7 +69,7 @@ Use it to send:
 ## Install locally
 
 ```bash
-pi install ./pi-chantra-plugin
+pi install @chantraio/pi-plugin
 ```
 
 ## Publish to the Pi package gallery

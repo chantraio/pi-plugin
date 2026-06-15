@@ -1,5 +1,5 @@
 {
-  "name": "pi-chantra-plugin",
+  "name": "@chantraio/pi-plugin",
   "version": "0.1.0",
   "description": "Connect Pi agents through Chantra channels: create event feeds, publish workflow messages, and build distributed agent pipelines.",
   "type": "module",
